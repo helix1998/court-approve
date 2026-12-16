@@ -88,3 +88,7 @@ This is an independent personal project, not affiliated with Meta or any AI prod
 ---
 
 Created by Tan (@helix1998) — Court Approve（有事起奏）
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/court-approve&type=Date)](https://star-history.com/#helix1998/court-approve&Date)
