@@ -1,0 +1,38 @@
+# Court Approve（有事起奏）
+
+> Muse空间沙滩皮肤里的 AI 一键审批玩法：有事起奏，无事退朝。Muse空间皮肤、Muse沙滩主题皮肤体系中的审批空间——大事收进一处，没明细不上奏，点一次批完，批完真办回写证据；没有大事就退朝。
+
+非官方个人项目，与 Meta 及 Muse 官方无关，未获得其背书。个人使用免费（代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0），闭源或商业使用需单独授权。
+
+## 核心卖点
+- 每天少批奏章：亲自判断的大事默认最多 3 件，其余静默排队；红线只拦真危险（删数据、花钱、对外发布、改红线、账号安全、不可逆）。
+- 没明细不上奏：发生了什么、决定什么、选项后果、证据、建议五项齐全才进待批清单。
+- 点一次批完、静默成功：按建议办 / 不办二选等权重，界面变化即反馈，撤销只留「撤销」二字。
+- 批完真办回写证据：拍板后派智能体去目标空间执行，结果与证据回写卡片。
+- 无事退朝：空状态是成品，不推送、不计数催办；朝堂开在沙滩上，用 AI 不再焦虑，而是舒适。
+- English: at most 3 real decisions a day; no detail, no hearing; one tap to decide with silent success; approval triggers real execution with evidence written back; nothing pending means court adjourned.
+- 한국어: 하루 직접 판단 최대 3건; 상세 없으면 올리지 않기; 원탭 결재와 조용한 성공; 승인 후 실제 처리하고 증거 기록; 일이 없으면 퇴청.
+- 日本語: 一日に自分で判断するのは最大3件；詳細なきは奏上せず；ワンタップ承認と静かな成功；承認後は実際に処理して証拠を書き戻す；事なきは退朝。
+
+## 核心原则
+- 从容预算：每天亲自判断的大事默认最多 3 件，其余静默排队。
+- 没明细不上奏：五项明细齐全才上奏，杜绝盲批。
+- 二选否定权：智能体只提名，人用「按建议办 / 不办」等权重二选拍板，被否不再推。
+- 静默成功：可逆操作一次点击生效，撤销只留「撤销」二字。
+- 真办回写：批完执行、证据回写，失败明确报错。
+
+## 文档
+- 仓库 README.md：定位、卖点、用法三步、常见问题与许可证。
+- 仓库 docs/design.md：设计思路详解（审批疲劳、从容预算、明细门禁、静默成功、真办回写、防筛选权变决定权）。
+- 仓库 index.html：落地页（卖点、截图、问答、许可证）。
+- 仓库 COMMERCIAL.md：商业授权说明。
+- 仓库 TOPICS.md：主题标签清单。
+
+## 多语版本
+- 中文：README.md（默认）。
+- English: README.en.md — Court Approve, one-tap AI approvals, Muse space beach skin.
+- 한국어: README.ko.md — Court Approve, AI 원탭 결재, Muse 공간 해변 스킨.
+- 日本語: README.ja.md — 有事起奏、AIワンタップ承認、Museスペース ビーチスキン。
+
+## 关键词
+Muse空间沙滩皮肤、Muse空间皮肤、Muse沙滩主题皮肤、Muse空间玩法、有事起奏、无事退朝、AI审批、一键审批、批奏章、个人AI治理、从容预算、静默成功、二选否定权、审批疲劳、human-in-the-loop、Court Approve、one-tap approval、approval fatigue、Muse space beach skin、Muse beach theme skin、Muse 공간 해변 스킨、AI 원탭 결재、Museスペース ビーチスキン、AIワンタップ承認。

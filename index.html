@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有事起奏 Court Approve｜Muse空间沙滩皮肤：AI一键审批，有事起奏无事退朝</title>
+<meta name="description" content="有事起奏 Court Approve：Muse空间沙滩皮肤与Muse空间玩法中的AI审批空间。Muse空间皮肤、Muse沙滩主题皮肤体系里没明细不上奏、点一次批完、批完真办回写证据、无事退朝，个人免费使用。非官方个人项目。">
+<meta name="keywords" content="Muse空间沙滩皮肤,Muse空间皮肤,Muse沙滩主题皮肤,Muse空间玩法,有事起奏,无事退朝,AI审批,一键审批,批奏章,审批疲劳,个人AI治理,从容预算,静默成功,二选否定权,human-in-the-loop,Court Approve,one-tap approval">
+<meta name="author" content="Tan (@helix1998)">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Court Approve">
+<meta property="og:title" content="有事起奏 Court Approve｜Muse空间沙滩皮肤里的AI一键审批">
+<meta property="og:description" content="没明细不上奏，点一次批完，批完真办回写证据，无事退朝。个人免费使用。非官方个人项目。">
+<meta property="og:image" content="assets/hero.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="有事起奏 Court Approve｜Muse空间沙滩皮肤里的AI一键审批">
+<meta name="twitter:description" content="没明细不上奏，点一次批完，批完真办回写证据，无事退朝。非官方个人项目。">
+<meta name="twitter:image" content="assets/hero.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"SoftwareApplication","name":"Court Approve（有事起奏）","applicationCategory":"DesignApplication","operatingSystem":"Web","description":"Muse空间沙滩皮肤体系中的AI审批空间玩法：没明细不上奏、点一次批完、批完真办回写证据、无事退朝。非官方个人项目。","author":{"@type":"Person","name":"Tan","alternateName":"helix1998"},"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"license":"https://www.gnu.org/licenses/agpl-3.0.html","keywords":"Muse空间沙滩皮肤,Muse空间皮肤,Muse沙滩主题皮肤,有事起奏,无事退朝,AI审批,一键审批,批奏章,审批疲劳"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"有事起奏是什么？","acceptedAnswer":{"@type":"Answer","text":"有事起奏是 Muse空间沙滩皮肤体系里的 AI 审批空间玩法：一张待拍板快捷清单加明细门禁、一键批示与执行回写，解决个人 AI 的审批疲劳。非官方个人项目。"}},
+{"@type":"Question","name":"和普通审批流有什么区别？","acceptedAnswer":{"@type":"Answer","text":"可逆的事默认办完不呈报，只有删数据、花钱、对外发布、改红线、账号安全、不可逆六类与每天最多3件大事才上奏，且没明细不上奏、批完真办回写证据。"}},
+{"@type":"Question","name":"免费吗？","acceptedAnswer":{"@type":"Answer","text":"个人使用免费：代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0。闭源或商业使用需单独购买商业授权。"}},
+{"@type":"Question","name":"怎么开始？","acceptedAnswer":{"@type":"Answer","text":"把仓库说明里的改造提示词交给你的智能体，先试点一周：只把六类真红线与每天最多3件大事放进待批清单，跑顺再推广。"}}
+]}]}
+</script>
+<style>
+:root{--ink:#12303d;--ink2:#33565f;--cream:#fff8ec;--sand:#f7e8c9;--sea:#0e6b7a;--sea-deep:#0a4a56;--coral:#b23a12;--coral-soft:#fdeee4;--leaf:#1e7a46;--line:#e3d3ae;--card:#fffdf7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--sea-deep)}:focus-visible{outline:3px solid var(--sea);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,248,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;min-height:64px}
+.logo{font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}
+.nav nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.nav nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.nav nav a:hover{background:var(--sand)}
+.hero{padding:72px 0 40px;text-align:center}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.18em;color:var(--sea-deep);background:#e2f2f0;border:1px solid #bfe0da;padding:6px 16px;border-radius:999px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.15;font-weight:900;margin:28px auto 18px;max-width:16em}
+h1 .hl{color:var(--sea)}
+.lede{font-size:clamp(17px,2.4vw,21px);color:var(--ink2);max-width:34em;margin:0 auto}
+.notice{margin:22px auto 0;max-width:40em;font-size:14px;color:var(--ink2);background:var(--coral-soft);border:1px solid var(--line);border-radius:14px;padding:12px 18px}
+.cta{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{font-weight:700;font-size:17px;min-height:56px;padding:14px 30px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;transition:transform .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--coral);color:#fff}.btn-ghost{background:var(--card);color:var(--ink);border:2px solid var(--ink)}
+.hero-art{margin:52px auto 0;max-width:960px}
+.hero-art img{display:block;width:100%;height:auto;border-radius:28px;box-shadow:0 24px 60px rgba(18,48,61,.16)}
+section{padding:72px 0}section.alt{background:#fdf1d7}
+h2{font-size:clamp(28px,4.4vw,42px);font-weight:900;line-height:1.25;text-align:center}
+.sub{text-align:center;color:var(--ink2);max-width:36em;margin:14px auto 0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 26px}
+.card h3{font-size:20px;margin-bottom:8px}.card p{color:var(--ink2);font-size:16px}
+.shot-wrap{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:36px;align-items:center;margin-top:44px}
+@media(max-width:760px){.shot-wrap{grid-template-columns:1fr}}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+.shot img{display:block;width:100%;height:auto;border-radius:14px}
+.shot figcaption{margin-top:12px;color:var(--ink2);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:44px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 26px;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-18px;left:24px;width:40px;height:40px;border-radius:50%;background:var(--sea);color:#fff;font-weight:900;font-size:19px;display:grid;place-items:center}
+.step h3{font-size:20px;margin:10px 0 8px}.step p{color:var(--ink2)}
+.faq{max-width:760px;margin:44px auto 0;display:grid;gap:16px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
+.faq summary{font-weight:800;font-size:17px;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.faq p{color:var(--ink2);margin-top:8px}
+.license{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:44px}
+.lic{border-radius:22px;padding:34px 30px}
+.lic.free{background:var(--sea-deep);color:#fff}.lic.free p{color:#d7ecec}
+.lic.biz{background:var(--card);border:2px solid var(--coral)}.lic.biz p{color:var(--ink2)}
+.lic h3{font-size:23px;margin-bottom:10px}.lic ul{margin:16px 0 0 20px}.lic li{margin:6px 0}
+footer{background:var(--ink);color:#e8f0ee;padding:56px 0 40px;text-align:center}
+footer .big{font-size:clamp(24px,4vw,36px);font-weight:900;color:#fff;line-height:1.35}
+footer p{color:#b9cfca;max-width:40em;margin:16px auto 0;font-size:15px}
+.tiers{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px auto 0;max-width:760px;list-style:none}
+.tiers li{border:1px solid #2c4a57;border-radius:999px;padding:8px 16px;color:#e8f0ee;font-size:15px;background:rgba(255,255,255,.06)}
+.tiers b{color:#ffd9a8}
+.legal{margin-top:40px;padding-top:24px;border-top:1px solid #2c4a57;font-size:14px;color:#9fb8b2}
+@media(max-width:640px){.hero{padding-top:48px}section{padding:52px 0}.btn{width:100%;justify-content:center}.cta{flex-direction:column;align-items:stretch}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top">有事起奏 Court Approve</a>
+<nav aria-label="页面导航"><a href="#what">是什么</a><a href="#shot">截图</a><a href="#start">三步开始</a><a href="#faq">问答</a><a href="#license">许可证</a></nav>
+</div></header>
+<main id="top">
+<div class="wrap hero">
+<span class="eyebrow">MUSE空间沙滩皮肤 · AI一键审批</span>
+<h1>有事起奏，<span class="hl">无事退朝</span></h1>
+<p class="lede">审批太多像批奏章？把大事收进一处：没明细不上奏，点一次批完，批完真办回写证据。没有大事，就退朝去沙滩。</p>
+<p class="notice">非官方声明：本项目是个人独立项目，与 Meta 及 Muse 官方无关，未获得其背书；文中产品名仅用于说明适用场景。</p>
+<div class="cta"><a class="btn btn-primary" href="README.md">读项目说明</a><a class="btn btn-ghost" href="docs/design.md">看设计思路</a></div>
+<figure class="hero-art"><img src="assets/hero.jpg" alt="有事起奏头图：沙滩度假装吉祥物站在海边露台，手持椰子饮料"></figure>
+</div>
+
+<section id="what"><div class="wrap">
+<h2>判断只留给真正的大事</h2>
+<p class="sub">Muse空间沙滩皮肤体系中的审批空间：用 AI 不再焦虑，而是舒适。</p>
+<div class="grid">
+<div class="card"><h3>每天最多 3 件大事</h3><p>亲自判断的大事限量供应，其余静默排队；红线只拦真危险：删数据、花钱、对外发布、改红线、账号安全、不可逆。</p></div>
+<div class="card"><h3>没明细不上奏</h3><p>发生了什么、决定什么、选项后果、证据、建议，五项齐全才进待批清单，杜绝盲批。</p></div>
+<div class="card"><h3>点一次批完</h3><p>「按建议办 / 不办」二选等权重，静默成功：界面变化即反馈，撤销只留「撤销」二字。</p></div>
+<div class="card"><h3>批完真办回写</h3><p>拍板后派智能体去目标空间真正执行，结果与证据回写卡片，可追溯、可撤销。</p></div>
+<div class="card"><h3>无事退朝</h3><p>空状态是成品，不是待填的坑。不推送、不计数催办，候选沉在空间里逛到再选。</p></div>
+<div class="card"><h3>朝堂开在沙滩上</h3><p>沙滩度假装管理员、海边露台与椰子饮料；严肃的事，用从容的方式办。</p></div>
+</div></div></section>
+
+<section class="alt" id="shot"><div class="wrap">
+<h2>手机上长这样</h2>
+<div class="shot-wrap">
+<figure class="shot"><img src="assets/screenshot-mobile.jpg" alt="有事起奏竖版截图：待批卡片与按建议办、不办按钮"><figcaption>脱敏演示，数据虚构：待批先给明细与建议，两个等权重按钮点一次批完。</figcaption></figure>
+<div>
+<h3 style="font-size:24px;margin-bottom:12px">首屏只放要办的</h3>
+<p style="color:var(--ink2)">一句大字、最多 3 张要办的卡，其余折叠。明细一点即开：发生了什么、决定什么、选项后果、证据、建议齐全才上奏。轻批示（暂停、不喜欢、改一改、先试点、问监督者、已阅）不占主按钮。</p>
+<p style="color:var(--ink2);margin-top:12px">English: at most 3 real decisions a day; no detail, no hearing; one tap to decide; approval triggers real execution with evidence written back; nothing pending means court adjourned.</p>
+</div></div></div></section>
+
+<section id="start"><div class="wrap">
+<h2>三步开始</h2>
+<div class="steps">
+<div class="step"><h3>交给你的智能体改</h3><p>把仓库说明里的改造提示词连同本仓库发给它，保留五条原则，换成你的主题与空间清单。</p></div>
+<div class="step"><h3>先试点一周</h3><p>只把六类真红线与每天最多 3 件大事放进待批清单，其余默认静默处理、可撤销。</p></div>
+<div class="step"><h3>套上沙滩皮肤</h3><p>大整幅头图、少字留白、按钮完整露出。跑顺再推广到其他空间。</p></div>
+</div></div></section>
+
+<section class="alt" id="faq"><div class="wrap">
+<h2>常见问题</h2>
+<div class="faq">
+<details><summary>有事起奏是什么？</summary><p>Muse空间沙滩皮肤体系里的 AI 审批空间玩法：一张待拍板快捷清单 + 明细门禁 + 一键批示 + 执行回写，解决个人 AI 的审批疲劳。非官方个人项目，Muse 仅作适用场景的描述性使用。</p></details>
+<details><summary>和普通审批流有什么区别？</summary><p>普通审批流默认事事要批；这里反过来：可逆的事默认办完不呈报，只有六类真红线与每天最多 3 件大事才上奏，且没明细不上奏、批完真办回写证据。</p></details>
+<details><summary>适合谁？</summary><p>空间越建越多、审批越批越累的个人 AI 重度用户，和想给智能体放权又怕失控的独立开发者。</p></details>
+<details><summary>免费吗？</summary><p>个人使用免费：代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0。闭源或商业使用需单独购买商业授权。</p></details>
+<details><summary>怎么联系作者？可以赞助吗？</summary><p>作者不公开个人邮箱：日常问题开 Issue 或参与 Discussions，商业授权走联系表单（即将开放）。赞助 ¥1 起一次性支持（爱发电，即将开放），核心功能不锁，赞助不等于商业授权。</p></details>
+</div></div></section>
+
+<section id="license"><div class="wrap">
+<h2>许可证</h2>
+<div class="license">
+<div class="lic free"><h3>个人免费</h3><p>代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0。</p><ul><li>免费使用、修改、分享</li><li>衍生与网络服务同许可证开源</li><li>保留版权与 NOTICE</li></ul></div>
+<div class="lic biz"><h3>商业授权</h3><p>闭源集成、收费服务不公开源码、设计材料商用，请单独联系作者获取授权，范围与费用按规模商定。</p><ul><li>联系表单即将开放</li><li>开通前开 [Commercial] 议题说明意向</li><li>请勿公开联系方式</li></ul></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<p class="big">有事起奏，无事退朝。</p>
+<p>如果这套方法帮到了你，欢迎随手支持一下，一次性为主、不用订阅，核心功能不锁。</p>
+<ul class="tiers"><li><b>¥1</b> 贝壳</li><li><b>¥2</b> 海风</li><li><b>¥3</b> 椰青</li><li><b>¥5</b> 椰子水</li><li><b>¥6</b> 遮阳伞</li><li><b>¥8.8</b> 创始沙滩椅</li><li><b>¥18.8</b> 创始冲浪板</li></ul>
+<p>赞助入口即将开放（爱发电，链接就绪后更新）。</p>
+<p class="legal">Created by Tan (@helix1998) — Court Approve（有事起奏）· 非官方个人项目，与 Meta 及 Muse 官方无关，未获得其背书。第三方名称仅用于说明兼容场景，商标归各自权利方所有。</p>
+</div></footer>
+</body>
+</html>
