@@ -29,7 +29,7 @@ Keywords: Muse空间沙滩皮肤 · Muse space beach skin · Muse beach theme sk
 
 **Valuable — decided, then actually done, with evidence.** A decision is not the end: the agent is dispatched to the target space to do the real work and writes the evidence back onto the card. And no detail, no hearing — every pending item must state what happened, what you are deciding, the options and consequences, the evidence, and a recommendation.
 
-**Core promise: AI without the anxiety, with comfort instead.** The heart of this Muse space beach skin (Muse空间沙滩皮肤) is not a color scheme; it turns using AI from anxiety into comfort. Court Approve is the room responsible for judgment: judgment is reserved for what truly matters, the rest is handled silently.
+**Core value: AI without the anxiety, with comfort instead.** The heart of this Muse space beach skin (Muse空间沙滩皮肤) is not a color scheme; it turns using AI from anxiety into comfort. Court Approve is the room responsible for judgment: judgment is reserved for what truly matters, the rest is handled silently.
 
 ## How it works
 
