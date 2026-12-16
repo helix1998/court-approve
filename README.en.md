@@ -2,6 +2,8 @@
 
 # Court Approve (有事起奏) | One-tap AI approvals in the Muse space beach skin: speak up if it matters, adjourn if it doesn't
 
+**This is a Muse space template — the "Court Approve" approval-space template.** It is for people drowning in AI-agent approvals who must personally sign off on everything; install it and you gain an approval space where real decisions gather in one place with detail and a recommendation, decided in one tap — and when nothing matters, the first screen simply says "court adjourned." It belongs to the Muse space beach skin (Muse空间沙滩皮肤) family and is an unofficial personal project, not affiliated with Meta or Muse.
+
 > Too many approvals, like an emperor buried in memorials? Gather the real decisions in one place: no detail, no hearing; one tap to decide; nothing pending — court adjourned, back to the beach.
 
 **Court Approve is the approval-space playbook inside the Muse space beach skin (Muse空间沙滩皮肤) system**: if you are looking for a Muse space skin or a Muse beach theme skin, or fighting approval fatigue from a personal AI agent that asks you about everything, this method collects decisions into one quick list — each item arrives with detail and a recommendation, you tap "Do as recommended / Don't do it" once, and the agent then does the real work in the target space and writes back the evidence. When nothing big is pending, the home screen simply says court is adjourned.
